@@ -1,0 +1,1175 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purea</title>
+
+  <!-- font -->
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/variable/pretendardvariable.css" />
+
+  <!--css-->
+  <link rel="stylesheet" href="./css/reset.css">
+  <link rel="stylesheet" href="./css/main.css">
+
+  <!--font-awesome-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+
+  <!-- google_icon -->
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0&icon_names=shopping_bag" />
+
+
+  <!-- swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!--gsap-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+
+  <!--user-->
+  <script src="./js/main.js" defer></script>
+
+
+</head>
+
+<body>
+
+
+  <div class="event">
+    <a href="#!">신규가입 시 5,000원 적립금 및 무료배송 쿠폰</a>
+  </div>
+
+  <header class="header">
+    <nav class="gnb">
+      <div class="logo_box">
+        <a href="#!"><img src="./images/logo.png" alt=""></a>
+      </div>
+      <div class="search_icon">
+        <a href="#!"><i class="fa-solid fa-magnifying-glass"></i></a>
+      </div>
+    </nav>
+  </header>
+
+  <div id="search_layer" class="search_layer">
+    <div class="search_inner">
+      <button class="search_close">&times;</button>
+      <div class="search_input_box">
+        <input type="text" placeholder="검색어를 입력해주세요.">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+
+      <div class="search_content">
+        <p class="search_title">인기검색어</p>
+        <ul class="keywords">
+          <li>여자</li>
+          <li>로맨틱</li>
+          <li>장미</li>
+          <li>레이어링</li>
+        </ul>
+
+        <p class="search_title">취향별 제품 보기</p>
+        <div class="themes">
+          <div class="theme">
+            <img src="./images/daily_circle.jpg" alt="">
+            <p>데일리</p>
+          </div>
+          <div class="theme">
+            <img src="./images/special_circle.jpg" alt="">
+            <p>특별한 날</p>
+          </div>
+          <div class="theme">
+            <img src="./images/pop_circle.jpg" alt="">
+            <p>개성 넘치는</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!--  -->
+
+  <nav class="gnb_bot">
+    <div class="bottom_nav">
+      <button id="menu_btn"><i class="fa-solid fa-bars"></i><span>전체메뉴</span></button>
+      <button><i class="fa-regular fa-heart"></i><span>찜한 상품</span></button>
+      <button><i class="fa-solid fa-house"></i><span>홈</span></button>
+      <button><span class="material-symbols-outlined shopping_bag">shopping_bag</span><span>장바구니</span></button>
+      <button><i class="fa-regular fa-user"></i><span>마이페이지</span></button>
+    </div>
+
+    <div class="side_overlay" id="sideoverlay">
+      <div class="side_menu" id="sideMenu">
+        <div class="menu_header">
+          <button id="close_btn">✕</button>
+        </div>
+        <div class="side_top">
+          <p>로그인이 필요합니다.</p>
+          <p><a href="#!">로그인</a></p>
+        </div>
+        <ul class="menu_list">
+          <li>
+            <button class="accordion">인기향수</button>
+          </li>
+          <li>
+            <button class="accordion">향수<i class="fa-solid fa-chevron-down"></i></button>
+            <ul class="submenu">
+              <li><a href="./subpage/subpage.html">오 드 퍼퓸</a></li>
+              <li><a href="./subpage/subpage.html">오 드 뚜왈렛</a></li>
+              <li><a href="./subpage/subpage.html">디스커버리 세트</a></li>
+              <li><a href="./subpage/subpage.html">향기별</a></li>
+            </ul>
+          </li>
+          <li>
+            <button class="accordion">선물제안<i class="fa-solid fa-chevron-down"></i></button>
+            <ul class="submenu">
+              <li><a href="./subpage/subpage.html">기프트세트</a></li>
+              <li><a href="./subpage/subpage.html">상황별 추천</a></li>
+              <li><a href="./subpage/subpage.html">쇼핑백</a></li>
+            </ul>
+          </li>
+          <li>
+            <button class="accordion">이벤트<i class="fa-solid fa-chevron-down"></i></button>
+            <ul class="submenu">
+              <li><a href="./subpage/subpage.html">프로모션</a></li>
+              <li><a href="./subpage/subpage.html">멤버십</a></li>
+            </ul>
+          </li>
+          <li>
+            <button class="accordion">브랜드<i class="fa-solid fa-chevron-down"></i></button>
+            <ul class="submenu">
+              <li><a href="./subpage/subpage.html">브랜드 소개</a></li>
+              <li><a href="./subpage/subpage.html">브랜드 소식</a></li>
+            </ul>
+          </li>
+          <li>
+            <button class="accordion">나만의 향기<i class="fa-solid fa-chevron-down"></i></button>
+            <ul class="submenu">
+              <li><a href="./subpage/subpage.html">향기 찾기</a></li>
+              <li><a href="./subpage/subpage.html">스타일링 제안</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="talk_button_wrapper">
+          <button id="sideChatBtn" class="side-chat-btn">1:1 TALK</button>
+        </div>
+
+
+      </div>
+    </div>
+
+
+  </nav>
+
+
+
+  <section class="visual_box">
+    <ul class="visual_main">
+      <li class="active"><img src="./images/mobile_vm.jpg" alt="비쥬얼메인1"></li>
+      <li><img src="./images/mobile_vm2.jpg" alt="비쥬얼메인2"></li>
+    </ul>
+    <div class="pagination"></div>
+  </section>
+
+  <div class="title_wrap">
+    <div class="title">BEST</div>
+  </div>
+
+
+
+
+  <section class="best_section">
+    <div class="swiper bestSwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro01.JPG" alt="베스트상품1">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">무화과 코코넛 퍼퓸</p>
+              <p class="best_info">무화과 | 코코넛 | 포근함</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">39,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro02.JPG" alt="베스트상품2">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">그린 카시스 퍼퓸</p>
+              <p class="best_info">청량한 카시스 | 산들바람 | 베티버</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">49,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro03.JPG" alt="베스트상품3">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">클린 머스크 퍼퓸</p>
+              <p class="best_info">비누 거품 | 아이리스 | 코튼 머스크</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">29,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro04.JPG" alt="베스트상품4">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">플라워 퍼퓸</p>
+              <p class="best_info">프리지아 | 이슬 머금은 장미 | 풀내음</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">39,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro05.JPG" alt="베스트상품5">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">코튼허그 퍼퓸</p>
+              <p class="best_info">은방울꽃 | 포근한 이불 | 머스크</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">39,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro06.JPG" alt="베스트상품6">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">스윗 시트러스 퍼퓸</p>
+              <p class="best_info">만다린 | 스위트피 | 라임</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">49,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro07.jpg" alt="베스트상품7">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">클린 머스크 퍼퓸</p>
+              <p class="best_info">비누 거품 | 아이리스 | 코튼 머스크</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">29,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro08.JPG" alt="베스트상품8">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">플라워 퍼퓸</p>
+              <p class="best_info">프리지아 | 이슬 머금은 장미 | 풀내음</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">39,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+      <div class="swiper-scrollbar"></div>
+    </div>
+
+
+
+  </section>
+
+
+  <div class="find_box">
+    <div class="find_img">
+      <img src="./images/find.jpg" alt="">
+    </div>
+    <div class="find_txt">
+      <p>나만의 향기 찾기</p>
+      <p>: Find your signature Scent</p>
+      <label for="popup_find_chk" class="start_btn">시작하기</label>
+    </div>
+  </div>
+
+  <input type="checkbox" id="popup_find_chk">
+  <input type="radio" name="find_step" id="step1" checked>
+  <input type="radio" name="find_step" id="step2">
+  <input type="radio" name="find_step" id="step3">
+  <input type="radio" name="find_step" id="step4">
+  <input type="radio" name="find_step" id="step5">
+  <input type="radio" name="find_step" id="step6">
+  <input type="radio" name="find_step" id="step7">
+
+
+  <div class="popup_find_box">
+    <div class="popup_find">
+      <div class="popup_top_find">
+        <div class="back_btn_wrap">
+          <label for="step1" class="back_btn_find">← 뒤로</label>
+          <label for="step2" class="back_btn_find">← 뒤로</label>
+          <label for="step3" class="back_btn_find">← 뒤로</label>
+          <label for="step4" class="back_btn_find">← 뒤로</label>
+          <label for="step5" class="back_btn_find">← 뒤로</label>
+          <label for="step6" class="back_btn_find">← 뒤로</label>
+        </div>
+        <div class="close_btn_wrap">
+          <label for="popup_find_chk" class="close_btn_find">X 닫기</label>
+        </div>
+      </div>
+
+      <div class="find_title">
+        <p>나만의 향기 찾기</p>
+        <p>나만의 시그니처 향기를 찾아보세요</p>
+      </div>
+
+      <div class="question_find_wrap">
+
+        <div class="question_step q1">
+          <p class="q_num">Q1</p>
+          <div class="speech_bubble">
+            <p>어떤 분위기의 향기를</p><span>좋아하시나요?</span>
+          </div>
+          <p class="q_num2"><strong style="color: #3E7580;">1</strong>/5</p>
+          <ul class="answer_find">
+            <li><label for="step2">달콤하고 부드러운</label></li>
+            <li><label for="step2">상쾌하고 시원한</label></li>
+            <li><label for="step2">무겁고 깊이있는</label></li>
+            <li><label for="step2">우아하고 따뜻한</label></li>
+            <li><label for="step2">깨끗하고 비누향같은</label></li>
+          </ul>
+        </div>
+
+        <div class="question_step q2">
+          <p class="q_num">Q2</p>
+          <div class="speech_bubble">
+            <p>향수를 고를 때</p><span>중요하게 생각하는 포인트는?</span>
+          </div>
+          <p class="q_num2"><strong style="color: #3E7580;">2</strong>/5</p>
+          <ul class="answer_find">
+            <li><label for="step3">잔향의 느낌</label></li>
+            <li><label for="step3">첫 향의 인상</label></li>
+            <li><label for="step3">전체적인 밸런스</label></li>
+            <li><label for="step3">계절, 상황에 어울리는지</label></li>
+            <li><label for="step3">나만의 개성 표현</label></li>
+          </ul>
+        </div>
+
+        <div class="question_step q3">
+          <p class="q_num">Q3</p>
+          <div class="speech_bubble">
+            <p>평소 자주 입는</p><span>옷 스타일은?</span>
+          </div>
+          <p class="q_num2"><strong style="color: #3E7580;">3</strong>/5</p>
+          <ul class="answer_find">
+            <li><label for="step4">캐주얼룩</label></li>
+            <li><label for="step4">포멀룩</label></li>
+            <li><label for="step4">모던룩</label></li>
+            <li><label for="step4">시크룩</label></li>
+            <li><label for="step4">러블리룩</label></li>
+          </ul>
+        </div>
+
+        <div class="question_step q4">
+          <p class="q_num">Q4</p>
+          <div class="speech_bubble">
+            <p>하루 중 언제쯤</p><span>향수를 뿌리시나요?</span>
+          </div>
+          <p class="q_num2"><strong style="color: #3E7580;">4</strong>/5</p>
+          <ul class="answer_find">
+            <li><label for="step5">외출 전 아침에</label></li>
+            <li><label for="step5">점심 약속 전에</label></li>
+            <li><label for="step5">저녁 데이트나 모임 전에</label></li>
+            <li><label for="step5">하루 마무리 전에</label></li>
+            <li><label for="step5">정해진 시간 없이 그때그때</label></li>
+          </ul>
+        </div>
+
+        <div class="question_step q5">
+          <p class="q_num">Q5</p>
+          <div class="speech_bubble">
+            <p>향수를 뿌리는</p><span>이유는?</span>
+          </div>
+          <p class="q_num2"><strong style="color: #3E7580;">5</strong>/5</p>
+          <ul class="answer_find">
+            <li><label for="step6">자신감을 위해</label></li>
+            <li><label for="step6">기분 전환용</label></li>
+            <li><label for="step6">매력어필용</label></li>
+            <li><label for="step6">취향 만족용</label></li>
+            <li><label for="step6">수집하기 위해</label></li>
+          </ul>
+        </div>
+
+
+
+        <div class="question_step q6">
+          <div class="result_box">
+            <p class="result_title">나만의 향기 추천 결과</p>
+            <img src="./images/result_perfume.JPG" alt="추천 향수">
+            <p class="result_txt">당신에게 어울리는 향수는</p>
+            <p class="result_txt2">플로럴 머스크 타입입니다.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="title_wrap">
+    <div class="title">NEW</div>
+  </div>
+
+
+
+  <section class="best_section">
+    <div class="swiper bestSwiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro09.jpg" alt="신상품1">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">아이리스 앰버 퍼퓸</p>
+              <p class="best_info">아이리스 | 바이올렛 | 샌달우드</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">59,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro10.jpg" alt="신상품2">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">오렌지 블라썸 퍼퓸</p>
+              <p class="best_info">오렌지 | 오렌지꽃 | 샌달우드</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">49,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro11.jpg" alt="신상품3">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">힐링데이 퍼퓸</p>
+              <p class="best_info">베르가못 | 페퍼 | 포근한 우디향</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">59,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro12.jpg" alt="신상품4">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">화이트 로즈 퍼퓸</p>
+              <p class="best_info">로즈 | 파인 트리 | 우아한 머스크향</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">39,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro13.jpg" alt="신상품5">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">레이니데이 퍼퓸</p>
+              <p class="best_info">풀잎 | 워터리 | 우디와 이끼</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">39,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro14.jpg" alt="신상품6">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">웜 코튼 퍼퓸</p>
+              <p class="best_info">플로럴 코튼 | 민트 | 백합</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">49,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro15.jpg" alt="신상품7">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">석류 머스크 퍼퓸</p>
+              <p class="best_info">석류 | 연꽃 | 히노끼 우드</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">49,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-slide">
+          <div class="best">
+            <div class="best_img">
+              <img src="./images/pro16.jpg" alt="신상품8">
+            </div>
+            <div class="best_txt">
+              <p class="best_title">스팀 글로스 퍼퓸</p>
+              <p class="best_info">알데하이드 | 머스크 | 앰버</p>
+              <p class="best_won">￦</p>
+              <span class="best_price">39,000</span>
+            </div>
+            <div class="best_icon test">
+              <p>CART</p>
+              <div class="wish_icon">
+                <i class="fa-regular fa-heart"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+      </div>
+      <div class="swiper-scrollbar"></div>
+    </div>
+  </section>
+
+
+
+  <p class="new_plus"><a href="./subpage/subpage.html">모든 제품</a></p>
+
+
+  <section class="styling_box">
+    <div class="st_title">
+      <p class="st_main_title">스타일링 제안</p>
+      <p class="st_sub_title">오늘의 룩을 더욱 특별하게 만들어줄 향수 스타일링</p>
+    </div>
+
+    <div class="styling_swiper_container">
+      <div class="styling_swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <img src="./images/styling01.jpg" alt="스타일링1">
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/styling02.jpg" alt="스타일링2">
+          </div>
+          <div class="swiper-slide">
+            <img src="./images/styling03.jpg" alt="스타일링3">
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="styling_caption" id="stylingCaption">
+      <div class="st_pro">
+        <div class="st_pro_img">
+          <img src="./images/pro06.JPG" alt="">
+        </div>
+        <div class="st_pro_txt">
+          <p class="caption_title">스윗 시트러스 퍼퓸</p>
+          <p class="caption_price">₩ 49,000</p>
+        </div>
+      </div>
+      <p class="caption_text">편안한 데님과 셔츠에 어울리는 <span class="highlight">산뜻한 시트러스향</span></p>
+    </div>
+  </section>
+
+
+  <p class="rv_title">고객후기</p>
+
+  <div class="review_wrap">
+    <section class="review_box">
+
+      <div class="review" data-modal="modal1">
+        <div class="review_img">
+          <img src="./images/review01.JPG" alt="">
+        </div>
+        <div class="review_txt">
+          <p class="rv_txt dot">최애향수입니다 ! 향이 은은해서 다른향수와는 비교가</p>
+          <p class="rv_name">김****</p>
+          <p class="rv_date">2025.04.16</p>
+        </div>
+        <div class="review_info">
+          <div class="rv_info_img">
+            <img src="./images/rv_pro01.jpg" alt="">
+          </div>
+          <div class="rv_info_txt">
+            <p class="rv_pro_name">더바디 퍼퓸</p>
+            <p class="rv_count">리뷰 56개</p>
+            <p class="rv_star">평점 5.0</p>
+          </div>
+        </div>
+      </div><!--review-->
+
+      <div class="review" data-modal="modal2">
+        <div class="review_img">
+          <img src="./images/review02.JPG" alt="">
+        </div>
+        <div class="review_txt">
+          <p class="rv_txt dot">지속력이 너무 좋아요 ~ 꾸준히 재구매하고</p>
+          <p class="rv_name">이****</p>
+          <p class="rv_date">2025.04.14</p>
+        </div>
+        <div class="review_info">
+          <div class="rv_info_img">
+            <img src="./images/rv_pro02.JPG" alt="">
+          </div>
+          <div class="rv_info_txt">
+            <p class="rv_pro_name">만다린 우드 퍼퓸</p>
+            <p class="rv_count">리뷰 77개</p>
+            <p class="rv_star">평점 5.0</p>
+          </div>
+        </div>
+      </div><!--review-->
+
+      <div class="review" data-modal="modal3">
+        <div class="review_img">
+          <img src="./images/review03.JPG" alt="">
+        </div>
+        <div class="review_txt">
+          <p class="rv_txt dot">주변사람들이 항상 물어보는 향수입니다 ㅎㅎ</p>
+          <p class="rv_name">김****</p>
+          <p class="rv_date">2025.04.16</p>
+        </div>
+        <div class="review_info">
+          <div class="rv_info_img">
+            <img src="./images/rv_pro03.JPG" alt="">
+          </div>
+          <div class="rv_info_txt">
+            <p class="rv_pro_name">크림 우드 퍼퓸</p>
+            <p class="rv_count">리뷰 32개</p>
+            <p class="rv_star">평점 5.0</p>
+          </div>
+        </div>
+      </div><!--review-->
+
+      <div class="review" data-modal="modal4">
+        <div class="review_img">
+          <img src="./images/review04.JPG" alt="">
+        </div>
+        <div class="review_txt">
+          <p class="rv_txt dot">다른 향수들과 레이어링할 때 너무 좋습니다! 지속력도</p>
+          <p class="rv_name">김****</p>
+          <p class="rv_date">2025.04.16</p>
+        </div>
+        <div class="review_info">
+          <div class="rv_info_img">
+            <img src="./images/rv_pro04.JPG" alt="">
+          </div>
+          <div class="rv_info_txt">
+            <p class="rv_pro_name">퓨어 그레이스 퍼퓸</p>
+            <p class="rv_count">리뷰 90개</p>
+            <p class="rv_star">평점 5.0</p>
+          </div>
+        </div>
+      </div><!--review-->
+    </section><!--review_box-->
+
+    <div class="review_modal_box" data-modal="modal1">
+      <div class="review_modal_bg" id="modal1">
+        <div class="review_modal">
+          <div class="review_modal_close">×</div>
+          <div class="review_modal_content">
+            <div class="review_modal_stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="review_customer">
+              <p>choo****</p>
+              <p>2025-04-01 13:19</p>
+            </div>
+            <img src="./images/review01.JPG" alt="리뷰 이미지" class="review_modal_img" />
+            <div class="review_modal_text">
+              <p>최애향수입니다 ! 향이 은은해서 다른향수와는 비교가 안 되네요 ~ 주변에도 항상 알리고 다닙니다 ! 잘 산 것 같아서 만족해용 ㅎㅎ</p>
+            </div>
+            <div class="review_pro">
+              <div class="review_pro_img">
+                <img src="./images/rv_pro01.jpg" alt="">
+              </div>
+              <p>더바디 퍼퓸</p>
+            </div>
+            <div class="review_comment">
+              <div class="comment_top">
+                <p>댓글 1</p>
+                <p class="cm_write">댓글쓰기</p>
+              </div>
+              <div class="comment_info">
+                <p>관리자</p>
+                <p class="ci_date">2025-04-02-16:23</p>
+              </div>
+              <div class="comment_txt">
+                <p>안녕하세요 고객님 Purea입니다.<br>
+                  소중한 리뷰 남겨주셔서 진심으로 감사드립니다.<br>
+                  고객님의 만족이 저희에게 큰 힘이 됩니다.<br>
+                  더 좋은 향기로 보답할게요 :)</p>
+              </div>
+            </div>
+            <div class="review_modal_comment_box">
+              <input type="text" placeholder="로그인이 필요합니다.">
+              <button id="reviewModalCommentSubmit">작성</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review_modal_box" data-modal="modal2">
+      <div class="review_modal_bg" id="modal2">
+        <div class="review_modal">
+          <div class="review_modal_close">×</div>
+          <div class="review_modal_content">
+            <div class="review_modal_stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="review_customer">
+              <p>leee****</p>
+              <p>2025-03-25 15:30</p>
+            </div>
+            <img src="./images/review02.JPG" alt="리뷰 이미지" class="review_modal_img" />
+            <div class="review_modal_text">
+              <p>지속력이 너무 좋아요 ~ 꾸준히 재구매하고 있는 상품입니다 ! 다음에는 다른 향도 도전해볼게요</p>
+            </div>
+            <div class="review_pro">
+              <div class="review_pro_img">
+                <img src="./images/rv_pro02.JPG" alt="">
+              </div>
+              <p>만다린 우드 퍼퓸</p>
+            </div>
+            <div class="review_comment">
+              <div class="comment_top">
+                <p>댓글 1</p>
+                <p class="cm_write">댓글쓰기</p>
+              </div>
+              <div class="comment_info">
+                <p>관리자</p>
+                <p class="ci_date">2025-03-26-13:20</p>
+              </div>
+              <div class="comment_txt">
+                <p>안녕하세요 고객님 Purea입니다.<br>
+                  소중한 리뷰 남겨주셔서 진심으로 감사드립니다.<br>
+                  고객님의 만족이 저희에게 큰 힘이 됩니다.<br>
+                  더 좋은 향기로 보답할게요 :)</p>
+              </div>
+            </div>
+            <div class="review_modal_comment_box">
+              <input type="text" placeholder="로그인이 필요합니다.">
+              <button id="reviewModalCommentSubmit">작성</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review_modal_box" data-modal="modal3">
+      <div class="review_modal_bg" id="modal3">
+        <div class="review_modal">
+          <div class="review_modal_close">×</div>
+          <div class="review_modal_content">
+            <div class="review_modal_stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="review_customer">
+              <p>kimm****</p>
+              <p>2025-03-15 10:05</p>
+            </div>
+            <img src="./images/review03.JPG" alt="리뷰 이미지" class="review_modal_img" />
+            <div class="review_modal_text">
+              <p>주변사람들이 항상 물어보는 향수입니다 ~ 정보 알려줄 때마다 너무 뿌듯하네요 ! 힐링하고 싶을 때 딱이에요 ㅠㅠ</p>
+            </div>
+            <div class="review_pro">
+              <div class="review_pro_img">
+                <img src="./images/rv_pro03.JPG" alt="">
+              </div>
+              <p>크림 우드 퍼퓸</p>
+            </div>
+            <div class="review_comment">
+              <div class="comment_top">
+                <p>댓글 1</p>
+                <p class="cm_write">댓글쓰기</p>
+              </div>
+              <div class="comment_info">
+                <p>관리자</p>
+                <p class="ci_date">2025-03-16-13:10</p>
+              </div>
+              <div class="comment_txt">
+                <p>안녕하세요 고객님 Purea입니다.<br>
+                  소중한 리뷰 남겨주셔서 진심으로 감사드립니다.<br>
+                  고객님의 만족이 저희에게 큰 힘이 됩니다.<br>
+                  더 좋은 향기로 보답할게요 :)</p>
+              </div>
+            </div>
+            <div class="review_modal_comment_box">
+              <input type="text" placeholder="로그인이 필요합니다.">
+              <button id="reviewModalCommentSubmit">작성</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review_modal_box" data-modal="modal4">
+      <div class="review_modal_bg" id="modal4">
+        <div class="review_modal">
+          <div class="review_modal_close">×</div>
+          <div class="review_modal_content">
+            <div class="review_modal_stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <div class="review_customer">
+              <p>mmik****</p>
+              <p>2025-03-10 16:49</p>
+            </div>
+            <img src="./images/review04.JPG" alt="리뷰 이미지" class="review_modal_img" />
+            <div class="review_modal_text">
+              <p>다른 향수들과 레이어링할 때 너무 좋은 향수입니다 ~ 흔한 향도 아니고, 섞었을 때 오묘하게 나는 향이 너무 좋은 것 같아요 >< </p>
+            </div>
+            <div class="review_pro">
+              <div class="review_pro_img">
+                <img src="./images/rv_pro04.JPG" alt="">
+              </div>
+              <p>퓨어 그레이스 퍼퓸</p>
+            </div>
+            <div class="review_comment">
+              <div class="comment_top">
+                <p>댓글 1</p>
+                <p class="cm_write">댓글쓰기</p>
+              </div>
+              <div class="comment_info">
+                <p>관리자</p>
+                <p class="ci_date">2025-03-12-17:00</p>
+              </div>
+              <div class="comment_txt">
+                <p>안녕하세요 고객님 Purea입니다.<br>
+                  소중한 리뷰 남겨주셔서 진심으로 감사드립니다.<br>
+                  고객님의 만족이 저희에게 큰 힘이 됩니다.<br>
+                  더 좋은 향기로 보답할게요 :)</p>
+              </div>
+            </div>
+            <div class="review_modal_comment_box">
+              <input type="text" placeholder="로그인이 필요합니다.">
+              <button id="reviewModalCommentSubmit">작성</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+
+
+  </div>
+
+
+
+
+  <section class="banner">
+    <img src="./images/banner4.jpg" alt="">
+    <img src="./images/banner5.jpg" alt="">
+  </section>
+
+
+
+  <footer class="footer">
+    <div class="footer_top">
+      <div class="footer_center">
+        <p class="center">고객센터</p>
+        <p class="tel" style="color: white;">+82 051-000-0000</p>
+        <p class="time">13:30 ~ 17:30&nbsp; | &nbsp;주말 및 공휴일 휴무</p>
+        <p class="option1 option"><a href="#!">이용약관</a></p>
+        <span class="bar">|</span>
+        <p class="option2 option"><a href="#!">개인정보처리방침</a></p>
+        <span class="bar">|</span>
+        <p class="option3 option"><a href="#!">사업자 정보 확인</a></p>
+      </div>
+
+      <div class="footer_section">
+        <details class="mobile_only">
+          <summary>고객서비스</summary>
+          <p>고객센터</p>
+          <p>자주 묻는 질문</p>
+        </details>
+      </div>
+
+      <div class="footer_section">
+        <details class="mobile_only">
+          <summary>마이페이지</summary>
+          <p>장바구니</p>
+          <p>주문조회</p>
+          <p>교환/환불</p>
+          <p>1:1 문의</p>
+        </details>
+      </div>
+
+      <div class="footer_section">
+        <details class="mobile_only">
+          <summary>정보</summary>
+          <p>공지사항</p>
+        </details>
+      </div>
+
+      <div class="footer_section">
+        <details class="mobile_only">
+          <summary>소셜미디어</summary>
+          <p>인스타그램</p>
+          <p>유튜브</p>
+          <p>카카오톡</p>
+        </details>
+      </div>
+    </div>
+  </footer>
+
+
+
+
+  <div class="mobile_container">
+    <button id="topBtn" class="floating-btn top-btn">TOP</button>
+
+
+    <div id="chatModal" class="modal hidden">
+      <div class="modal-content">
+        <span id="closeModal" class="close">&times;</span>
+        <input type="checkbox" id="talk_label" hidden>
+
+        <input type="radio" name="talk_tab" id="tab_home" checked hidden>
+        <input type="radio" name="talk_tab" id="tab_chat" hidden>
+        <input type="radio" name="talk_tab" id="tab_settings" hidden>
+
+        <div class="talk_popup">
+          <div class="talk_top">
+            <img src="./images/talk.jpg" alt="상단 배경">
+          </div>
+
+          <p class="talk_time"><a href="#!">운영시간 보기</a></p>
+
+          <div class="talk_body">
+            <div class="tab_content" id="content_home">
+              <div class="talk_box">
+                <p class="greeting">
+                  안녕하세요.<br>
+                  궁금하신 내용을 아래에 남겨주세요 :)
+                </p>
+                <a class="chat_btn">문의하기 <i class="fa-solid fa-paper-plane"></i></a>
+              </div>
+
+              <div class="other">
+                <p class="other_txt">다른 방법으로 문의</p>
+                <div class="icons">
+                  <a href="#!"><i class="fa-solid fa-comment yellow"></i></a>
+                  <a href="#!"><i class="fa-solid fa-comment-dots green"></i></a>
+                </div>
+              </div>
+              <p class="note">채널톡 이용중</p>
+            </div>
+
+
+
+            <div class="tab_content" id="content_chat">
+              <div class="chat_section">
+                <i class="fa-solid fa-comment-dots"></i>
+                <p class="chat_text">대화를 시작해보세요</p>
+                <a class="chat_btn new_chat">새 문의하기 <i class="fa-solid fa-paper-plane plane"></i></a>
+              </div>
+            </div>
+
+            <div class="tab_content" id="content_settings">
+              <div class="settings_section">
+                <i class="fa-solid fa-circle-user st_user"></i>
+                <a href="#!" class="st_write">정보 입력하기</a>
+                <p>상담환경</p>
+                <div class="setting_item st_line">
+                  <span>알림음</span>
+                  <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                  </label>
+                </div>
+                <p>광고 수신설정</p>
+                <div class="setting_item">
+                  <span>문자 수신거부</span>
+                  <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                  </label>
+                </div>
+                <div class="setting_item">
+                  <span>이메일 수신거부</span>
+                  <label class="switch">
+                    <input type="checkbox">
+                    <span class="slider"></span>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="talk_bot_box">
+            <label class="talk_bot" for="tab_home">
+              <i class="fa-solid fa-house"></i>
+              <p>홈</p>
+            </label>
+            <label class="talk_bot" for="tab_chat">
+              <i class="fa-solid fa-comment-dots green"></i>
+              <p>대화</p>
+            </label>
+            <label class="talk_bot" for="tab_settings">
+              <i class="fa-solid fa-gear"></i>
+              <p>설정</p>
+            </label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+
+</body>
+
+</html>
